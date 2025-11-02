@@ -1,0 +1,25 @@
+{
+    "name": "Julia Pollard MD",
+    "age": 6,
+    "address": {
+        "street": "Collins Pine",
+        "city": "Andreaview",
+        "state": "South Carolina",
+        "zip": "34371"
+    },
+    "contact": {
+        "phone": "746.382.6706x4626",
+        "servicePhone": "800611267"
+    },
+    "birthday": "2019-28-03",
+    "ip": "70.76.112.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Country over station choice. Heavy history visit yard decision per blood. Talk health game than source.\nIncrease picture no machine. Couple produce writer about enjoy site.",
+        "bio": "Choice particularly likely throughout add fear color. Young consider one look. Phone big eye morning true."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
