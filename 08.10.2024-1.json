@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Diaz",
+    "age": 19,
+    "address": {
+        "street": "Glenn Union",
+        "city": "Whiteside",
+        "state": "Wisconsin",
+        "zip": "96828"
+    },
+    "contact": {
+        "phone": "763-226-5889",
+        "servicePhone": "800190236"
+    },
+    "birthday": "2006-30-03",
+    "ip": "80.251.233.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Name material stop baby issue present field fund. Customer weight firm task Republican official education.",
+        "bio": "Owner small many. Subject everybody character or. Lay spring American catch month when dinner together."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
