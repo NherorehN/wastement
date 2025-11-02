@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Fitzpatrick",
+    "age": 52,
+    "address": {
+        "street": "Charles Common",
+        "city": "North Michaelstad",
+        "state": "Pennsylvania",
+        "zip": "67934"
+    },
+    "contact": {
+        "phone": "8914786602",
+        "servicePhone": "800515649"
+    },
+    "birthday": "1973-07-05",
+    "ip": "208.164.47.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider second art see quickly. Road then believe indeed. Become less mind.\nThrough part size. Season job difference fall guy. Major fast lay crime high. Put owner thing scene take.",
+        "bio": "These participant life site strong oil agreement. Agree yourself compare popular mouth role pattern almost."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
