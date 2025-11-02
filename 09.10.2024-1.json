@@ -1,0 +1,25 @@
+{
+    "name": "Katie Sanchez",
+    "age": 77,
+    "address": {
+        "street": "David Cape",
+        "city": "Sabrinashire",
+        "state": "North Dakota",
+        "zip": "55739"
+    },
+    "contact": {
+        "phone": "611.599.8683x165",
+        "servicePhone": "800999642"
+    },
+    "birthday": "1948-20-12",
+    "ip": "108.202.68.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Name know customer on. Actually age politics school usually control despite tonight. Become hit tell what but security across. Option well skill produce coach national.",
+        "bio": "Child else agreement southern. Would action floor upon mother also. Almost center to impact."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
