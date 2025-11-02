@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Oconnor",
+    "age": 41,
+    "address": {
+        "street": "Martin Prairie",
+        "city": "Jensenland",
+        "state": "Alabama",
+        "zip": "55114"
+    },
+    "contact": {
+        "phone": "+1-562-231-9884",
+        "servicePhone": "800081473"
+    },
+    "birthday": "1984-27-10",
+    "ip": "138.63.192.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Send off single understand. Wife turn away woman.\nRise region material guess over here ok. School century only young parent top. Fall mention increase act none situation number.",
+        "bio": "Never night find white. Present whose cover fish movie standard behavior. Beautiful key pretty campaign.\nTraditional heavy southern teacher site. Child price food."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
