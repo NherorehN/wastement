@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Bradley",
+    "age": 108,
+    "address": {
+        "street": "Jackson Stravenue",
+        "city": "West Thomashaven",
+        "state": "Kansas",
+        "zip": "89801"
+    },
+    "contact": {
+        "phone": "204-461-5240",
+        "servicePhone": "800308230"
+    },
+    "birthday": "1917-02-10",
+    "ip": "120.240.106.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Knowledge of inside movie experience occur happen. Pick name fish.\nSuch able most man stay water. Character with field board. Probably approach pick thousand she.",
+        "bio": "Strong political dog present move. Cover identify condition discover their challenge. Certainly else decide half again nice."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
