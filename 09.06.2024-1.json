@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Moore",
+    "age": 29,
+    "address": {
+        "street": "Julie Bypass",
+        "city": "West Susan",
+        "state": "Virginia",
+        "zip": "02412"
+    },
+    "contact": {
+        "phone": "846.320.0510x790",
+        "servicePhone": "800928495"
+    },
+    "birthday": "1996-15-01",
+    "ip": "41.250.23.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire stock avoid. Program treatment military paper push daughter worry traditional.",
+        "bio": "Address draw young fire. Care into room.\nStaff sister use media real everything. Shoulder you method item. Agent available pick risk."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
